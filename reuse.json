@@ -1,0 +1,14 @@
+{
+  "plastic": {"reuse": ["Plant pot or self-watering planter", "Pen or tool holder", "Bird feeder"], "recycle": "Rinse, remove the cap, crush and place in dry recycling.", "dispose": "Never burn plastic."},
+  "cardboard": {"reuse": ["Storage or drawer organiser", "Gift box", "Kids craft material"], "recycle": "Flatten it and keep it dry.", "dispose": "Greasy or soiled cardboard can go to compost."},
+  "paper": {"reuse": ["Scrap notes", "Gift wrapping", "Craft or seed-starting pots"], "recycle": "Keep it clean and dry for recycling.", "dispose": "Shred soiled paper and compost it."},
+  "metal": {"reuse": ["Pencil holder", "Planter", "Candle holder"], "recycle": "Rinse and crush before recycling.", "dispose": "Cover sharp edges with tape."},
+  "brown-glass": {"reuse": ["Storage jar", "Candle holder", "Small vase"], "recycle": "Rinse and take to glass recycling.", "dispose": "Wrap broken glass in paper first."},
+  "green-glass": {"reuse": ["Vase", "Candle holder", "Desk organiser"], "recycle": "Rinse and take to glass recycling.", "dispose": "Wrap broken glass in paper first."},
+  "white-glass": {"reuse": ["Spice or food storage jar", "Candle holder", "Decoration"], "recycle": "Rinse and take to glass recycling.", "dispose": "Wrap broken glass in paper first."},
+  "battery": {"reuse": ["Not a packaging item and not reusable"], "recycle": "Take to an e-waste or battery collection point.", "dispose": "Never put batteries in normal trash."},
+  "biological": {"reuse": ["Not a packaging item"], "recycle": "Compost it.", "dispose": "Keep it separate from dry waste."},
+  "clothes": {"reuse": ["Not a packaging item. Donate, or reuse as cleaning cloth or cloth bag"], "recycle": "Textile recycling or donation.", "dispose": "Wash before donating."},
+  "shoes": {"reuse": ["Not a packaging item. Donate, or reuse as a planter"], "recycle": "Shoe donation or recycling drive.", "dispose": "Don't throw usable shoes away."},
+  "trash": {"reuse": ["Not a packaging item"], "recycle": "Cannot be recycled.", "dispose": "Place in general waste."}
+}
